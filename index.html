@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>CAPTURE — Your Personal Digital Home</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><div class="brand">CAPTURE</div><div class="tagline">Your Personal Digital Home</div></header>
+  <main>
+    <section class="welcome">
+      <p class="eyebrow">A calmer place for your digital life</p>
+      <h1>Everything worth keeping.<br>One place.</h1>
+      <p>Save notes and links today. Cloud files and sync will be enabled after secure setup.</p>
+    </section>
+    <section class="panel">
+      <h2>Save something</h2>
+      <form id="capture-form">
+        <label for="title">Title</label><input id="title" required maxlength="160" placeholder="Give it a name">
+        <label for="kind">Type</label>
+        <select id="kind"><option>Note</option><option>Link</option></select>
+        <label for="body">Content or website address</label>
+        <textarea id="body" rows="4" placeholder="Write a note or paste a link"></textarea>
+        <button type="submit">Save to this device</button>
+      </form>
+      <p id="status" role="status"></p>
+    </section>
+    <section class="panel">
+      <div class="library-head"><h2>Your library</h2><input id="search" placeholder="Search your items"></div>
+      <div id="items" class="items"></div>
+    </section>
+    <p class="notice">Device-only starter: items are stored in this browser on this device. Cloud backup and account sign-in are not enabled yet. Export a backup regularly.</p>
+    <button id="export" class="secondary">Export backup</button>
+  </main>
+  <footer>CAPTURE · Private by design</footer>
+  <script src="app.js"></script>
+</body>
+</html>
